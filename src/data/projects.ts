@@ -16,10 +16,10 @@ export const projects: Project[] = [
     alt: 'Scrub app start screen with the three steps',
     description:
       'An Android app that finds every photo of a person on your phone using on-device face recognition, then moves them to the trash or a private vault. You add a clear photo of the person, tap their face, and Scrub scans the whole gallery. You decide which matches go to the trash and which get hidden. Nothing is removed until you confirm.',
-    // TODO: add the face-recognition library, scan speed and how the private vault works.
+    // TODO: explain how the private vault works.
     howIBuiltIt:
-      'Written in Kotlin for Android. Face matching runs entirely on the phone, so no photo is uploaded anywhere.',
-    tags: ['Kotlin', 'Android', 'On-device ML', 'Face recognition'],
+      'Kotlin with Jetpack Compose. ML Kit finds the faces, which are aligned, turned into FaceNet embeddings with TensorFlow Lite (LiteRT) and matched by cosine similarity, with filters for size, pose and blur and an adjustable threshold. Everything runs on the phone, so no photo leaves it. Embeddings are cached so repeat scans only process new photos, and the matching, caching and face pipeline are covered by JUnit and instrumented tests.',
+    tags: ['Kotlin', 'Jetpack Compose', 'ML Kit', 'TensorFlow Lite'],
     repo: 'https://github.com/StefanNajdoskii/Scrub',
   },
   {

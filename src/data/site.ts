@@ -2,7 +2,7 @@
 export const site = {
   name: 'Stefan Najdoski',
   url: 'https://stefannajdoskii.github.io',
-  title: 'Stefan Najdoski · Android & Java developer',
+  title: 'Stefan.',
   description:
     'Stefan Najdoski, final-year computer science student at FICT Bitola. Android apps in Kotlin, Spring Boot backends and JavaFX desktop tools.',
   email: 'najdoski.stefan@uklo.edu.mk',

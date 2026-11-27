@@ -4,7 +4,8 @@ export const skills: { group: string; items: [skill: string, usedIn: string][] }
     group: 'Android',
     items: [
       ['Kotlin', 'Scrub, Rent-a-Car MK'],
-      ['On-device face recognition', 'Scrub'],
+      ['Jetpack Compose', 'Scrub'],
+      ['ML Kit, TensorFlow Lite', 'Scrub'],
       ['Firebase, Firestore', 'Rent-a-Car MK'],
       ['Room, MVVM', 'Rent-a-Car MK'],
     ],
