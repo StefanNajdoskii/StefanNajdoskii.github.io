@@ -1,0 +1,30 @@
+---
+import Icon from './Icon.astro';
+import { site } from '@/data/site';
+
+const links = [
+  { href: '#about', label: 'About' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#contact', label: 'Contact' },
+  { href: '#blog', label: 'Blog' },
+];
+---
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Stefan<b>.</b></a>
+    <div class="top-right">
+      <nav aria-label="Sections">
+        {links.map((l) => <a href={l.href}>{l.label}</a>)}
+      </nav>
+      <button class="theme" id="themeBtn" aria-label="Dark background">
+        <Icon name="sun" class="sun" />
+        <Icon name="moon" class="moon" />
+      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" hidden>
+    {links.map((l) => <a href={l.href}>{l.label}</a>)}
+    <a href={site.github} target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>

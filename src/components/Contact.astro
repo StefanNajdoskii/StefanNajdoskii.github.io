@@ -1,0 +1,23 @@
+---
+import Icon from './Icon.astro';
+import { site } from '@/data/site';
+---
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Get in touch</h2>
+      <p class="lead">{site.availability}</p>
+      <p>Feel free to reach out by email or LinkedIn. All my code is on GitHub.</p>
+      <div class="actions">
+        <a class="btn btn-blue" href={`mailto:${site.email}`}><Icon name="mail" /> Email me</a>
+        <a class="btn btn-line" href={site.linkedin} target="_blank" rel="noopener"><Icon name="linkedin" /> LinkedIn</a>
+        <a class="btn btn-line" href={site.github} target="_blank" rel="noopener"><Icon name="github" /> GitHub</a>
+        <a class="btn btn-line" href={site.cv} download><Icon name="download" /> Download CV</a>
+      </div>
+    </div>
+    <dl>
+      <dt>Email</dt>
+      <dd><a href={`mailto:${site.email}`}>{site.email}</a></dd>
+    </dl>
+  </div>
+</section>

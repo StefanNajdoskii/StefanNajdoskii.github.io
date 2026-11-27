@@ -1,0 +1,33 @@
+---
+import { skills } from '@/data/skills';
+
+const story = [
+  { title: 'Computers first', text: 'I reinstalled Windows for the neighbours, "fixed" their viruses and built my own PC.' },
+  { title: 'Strongest at now', text: 'Android apps in Kotlin and desktop apps in Java. Scrub matches faces on the phone itself, and PixelCapture records the screen with audio through FFmpeg.' },
+  { title: 'Learning now', text: 'The Java Programming Masterclass on Udemy, alongside my final year at FICT.' },
+];
+---
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About me</h2>
+      <p>I've been taking computers apart since I was little, and I still do. Now I write the software too.</p>
+      <div class="story">
+        {story.map((s) => (
+          <blockquote><h3>{s.title}</h3><p>{s.text}</p></blockquote>
+        ))}
+      </div>
+    </div>
+
+    <div class="menu" aria-label="Skills">
+      {skills.map((g) => (
+        <>
+          <h3>{g.group}</h3>
+          <ul>
+            {g.items.map(([skill, usedIn]) => <li><span>{skill}</span><b>{usedIn}</b></li>)}
+          </ul>
+        </>
+      ))}
+    </div>
+  </div>
+</section>

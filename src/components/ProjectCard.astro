@@ -1,0 +1,24 @@
+---
+import Icon from './Icon.astro';
+import type { Project } from '@/data/projects';
+
+interface Props { project: Project; index: number }
+const { project: p, index } = Astro.props;
+const num = String(index + 1).padStart(2, '0');
+---
+<article class="proj" id={`p${index + 1}`}>
+  <img src={p.image} alt={p.alt} width="1600" height="1000" loading="lazy" decoding="async" />
+  <div>
+    <div class="proj-num">{num}</div>
+    <h3>{p.title}</h3>
+    <p>{p.description}</p>
+    <div class="how">
+      <h4>How I built it</h4>
+      <p>{p.howIBuiltIt}</p>
+    </div>
+    <ul class="tags">{p.tags.map((t) => <li>{t}</li>)}</ul>
+    <div class="actions">
+      <a class="btn btn-line btn-sm" href={p.repo} target="_blank" rel="noopener"><Icon name="github" /> Source code</a>
+    </div>
+  </div>
+</article>
