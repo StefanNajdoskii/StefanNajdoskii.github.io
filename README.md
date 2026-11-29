@@ -45,7 +45,7 @@ The page has a light and a dark theme that follows your device setting, and a me
 ```
 
 ## Running it locally
-
+ 
 Requires Node.js 22 or newer.
 
 ```bash
@@ -77,7 +77,7 @@ Push to `main` and the post appears on the site within a couple of minutes. Add 
 - Skills: `src/data/skills.ts`
 - Email, links, CV and availability: `src/data/site.ts`
 
-## Contact
+## Contact 
 
 - Email: najdoski.stefan@uklo.edu.mk
 - LinkedIn: [stefan-najdoski-7a055a2b4](https://www.linkedin.com/in/stefan-najdoski-7a055a2b4/)
