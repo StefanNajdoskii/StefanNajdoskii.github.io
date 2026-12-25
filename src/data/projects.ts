@@ -6,7 +6,10 @@ export interface Project {
   description: string;
   howIBuiltIt: string;
   tags: string[];
-  repo: string;
+  /** Public source code. Leave out for a private project. */
+  repo?: string;
+  /** The project's own website, if it has one. */
+  website?: string;
 }
 
 export const projects: Project[] = [
@@ -20,7 +23,7 @@ export const projects: Project[] = [
     howIBuiltIt:
       'Kotlin with Jetpack Compose. ML Kit finds the faces, which are aligned, turned into FaceNet embeddings with TensorFlow Lite (LiteRT) and matched by cosine similarity, with filters for size, pose and blur and an adjustable threshold. Everything runs on the phone, so no photo leaves it. Embeddings are cached so repeat scans only process new photos, and the matching, caching and face pipeline are covered by JUnit and instrumented tests.',
     tags: ['Kotlin', 'Jetpack Compose', 'ML Kit', 'TensorFlow Lite'],
-    repo: 'https://github.com/StefanNajdoskii/Scrub',
+    website: 'https://stefannajdoskii.github.io/Scrub/',
   },
   {
     title: 'FinTrack',

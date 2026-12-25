@@ -18,7 +18,8 @@ const num = String(index + 1).padStart(2, '0');
     </div>
     <ul class="tags">{p.tags.map((t) => <li>{t}</li>)}</ul>
     <div class="actions">
-      <a class="btn btn-line btn-sm" href={p.repo} target="_blank" rel="noopener"><Icon name="github" /> Source code</a>
+      {p.website && <a class="btn btn-line btn-sm" href={p.website} target="_blank" rel="noopener"><Icon name="globe" /> Website</a>}
+      {p.repo && <a class="btn btn-line btn-sm" href={p.repo} target="_blank" rel="noopener"><Icon name="github" /> Source code</a>}
     </div>
   </div>
 </article>
