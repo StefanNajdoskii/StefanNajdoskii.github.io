@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Услови за користење | Scrub</title>
+<meta name="description" content="Отстрани една личност од своите фотографии.">
+<style>
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_semibold.ttf"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_extrabold.ttf"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest_variable.ttf"); font-weight: 100 900; font-display: swap; }
+:root { --chalk: #F2F3EF; --paper: #FFFFFF; --graphite: #23252A; --pencil: #6B6F76; --smudge: #D9DBD5; --eraser: #F2A0AE; }
+@media (prefers-color-scheme: dark) {
+  :root { --chalk: #1A1B1E; --paper: #24262A; --graphite: #ECEDE8; --pencil: #9A9EA5; --smudge: #34373C; }
+}
+* { box-sizing: border-box; }
+html { background: var(--chalk); color: var(--graphite); }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 42rem; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 40px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.wordmark { font-family: "Bricolage", system-ui, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -1.5px;
+  color: var(--graphite); text-decoration: none; position: relative; z-index: 0; line-height: 1; }
+.wordmark::before { content: ""; position: absolute; left: -4px; right: -6px; bottom: 2px; height: 14px; z-index: -1;
+  background: var(--eraser); border-radius: 8px; transform: rotate(-3deg); }
+nav a { color: var(--pencil); margin-left: 16px; font-size: 15px; }
+h1, h2 { font-family: "Bricolage", system-ui, sans-serif; font-weight: 600; line-height: 1.25; }
+:lang(mk) h1, :lang(mk) h2 { font-family: "Onest", system-ui, sans-serif; }
+h1 { font-size: 32px; margin: 48px 0 8px; letter-spacing: -0.5px; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+p, li { max-width: 68ch; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
+li::marker { color: var(--pencil); }
+.meta { color: var(--pencil); font-size: 15px; margin-top: 0; }
+.note { border: 1px solid var(--smudge); border-radius: 6px; padding: 12px 14px; font-size: 15px; margin-top: 24px; }
+a { color: var(--graphite); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--graphite); outline-offset: 3px; border-radius: 4px; }
+.links { list-style: none; padding: 0; margin: 32px 0; border-top: 1px solid var(--smudge); }
+.links li { border-bottom: 1px solid var(--smudge); margin: 0; }
+.links a { display: block; padding: 16px 0; text-decoration: none; font-size: 18px; }
+.links a:hover { text-decoration: underline; }
+footer { color: var(--pencil); font-size: 14px; padding-top: 48px; padding-bottom: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="index-mk.html" aria-label="Почетна на Scrub">scrub</a>
+  <nav><a href="terms.html" lang="en">English</a></nav>
+</header>
+<main>
+<p class="note">Ова е превод за полесно читање. Важечка е англиската верзија.</p>
+<h1>Услови за користење</h1>
+<p class="meta">Последна измена: 21 декември 2026. Верзија 1.</p>
+<p>Овие услови важат кога го користиш Scrub. Те молиме прочитај ги. Со користење на Scrub се согласуваш со нив. Ако не се согласуваш, не го користи Scrub.</p>
+<h2>Кои сме ние</h2>
+<p>Scrub го прави Стефан Најдоски, самостоен развивач што објавува како Najdoski Apps („ние“). Можеш да не контактираш на <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a>.</p>
+<h2>Што прави Scrub</h2>
+<p>Scrub ти помага да ги најдеш фотографиите на телефонот на кои е една личност што ќе ја избереш. Користи препознавање лица што работи само на твојот телефон. Ти ги прегледуваш пронајдените фотографии и одлучуваш што ќе биде со секоја: ќе ја преместиш во корпата на телефонот, ќе ја скриеш во Скриени фотографии во Scrub или ќе ја задржиш.</p>
+<h2>Сметки</h2>
+<ul>
+<li>Сметката не е задолжителна. Можеш да го користиш целиот Scrub без неа.</li>
+<li>Ако се најавиш, сметката ја обезбедува Firebase Authentication, услуга на Google.</li>
+<li>Внеси точни податоци и чувај ја најавата безбедна. Ти си одговорен за она што се случува со твојата сметка.</li>
+<li>Можеш да ја избришеш сметката кога сакаш, во Сметка &gt; Избриши ја сметката.</li>
+<li>Може да суспендираме или избришеме сметка што ги прекршува овие услови.</li>
+</ul>
+<h2>Возраст</h2>
+<p>Мора да имаш најмалку 16 години за да го користиш Scrub. Ако си помлад, можеш да го користиш само со дозвола од родител или старател.</p>
+<h2>Чесно користење</h2>
+<ul>
+<li>Скенирај само фотографии со кои смееш да управуваш.</li>
+<li>Не користи го Scrub за да препознаваш, следиш, надгледуваш или вознемируваш некого, ниту за да собираш информации за луѓе.</li>
+<li>Не обидувај се да ја копираш, расклопуваш, расипеш или злоупотребиш апликацијата или нејзините услуги.</li>
+</ul>
+<h2>Препознавањето лица не е совршено</h2>
+<p>Scrub може да пропушти фотографии од личноста што си ја избрал, а може да препознае и некој што само личи на неа. Секогаш прегледај ги резултатите пред да преместиш фотографии во корпа или да ги скриеш. Ништо не се отстранува додека не потврдиш.</p>
+<h2>Ти си одговорен за своите фотографии</h2>
+<ul>
+<li>Фотографиите што ќе ги преместиш во корпа можеш да ги вратиш од корпата на телефонот околу 30 дена. Потоа се избришани засекогаш.</li>
+<li>Скриените фотографии се чуваат само во Scrub на твојот телефон. Се губат засекогаш ако го деинсталираш Scrub или ги избришеш неговите податоци. Пред тоа врати ги оние што сакаш да ги задржиш.</li>
+<li>Ние никогаш не ги добиваме твоите фотографии, па не можеме да ти ги вратиме.</li>
+<li>Чувај резервни копии од фотографиите што ти се важни.</li>
+</ul>
+<h2>Приватност</h2>
+<p>Твоите фотографии и податоците за лицата никогаш не го напуштаат телефонот. Ако се најавиш, само податоците за сметката одат до Firebase Authentication. Политиката за приватност го објаснува ова во целост. Можеш да ја прочиташ во апликацијата (Сметка &gt; Политика за приватност) или на <a href="https://stefannajdoskii.github.io/Scrub/privacy.html">https://stefannajdoskii.github.io/Scrub/privacy.html</a>.</p>
+<h2>Без гаранција</h2>
+<p>Scrub е бесплатен и се нуди „како што е“. Колку што дозволува законот, не ветуваме дека секогаш ќе работи, ќе биде точен или достапен, и не сме одговорни за загуба или штета од користењето, вклучително и изгубени или избришани фотографии. Ништо во овие услови не ги ограничува правата што ги имаш според законите за заштита на потрошувачите, кои не може да се променат со договор.</p>
+<h2>Сопственост</h2>
+<p>Scrub, неговиот дизајн и код се наши. Деловите што ги направиле други ги задржуваат своите лиценци, на пример моделот за препознавање лица FaceNet (Apache License 2.0) и фонтовите Bricolage Grotesque и Onest (SIL Open Font License). Целиот список, со секоја лиценца, е во апликацијата во Сметка &gt; Лиценци за отворен код.</p>
+<h2>Промени на условите</h2>
+<p>Може да ги ажурираме овие услови. Кога ќе направиме важни промени, Scrub ќе прикаже известување и ќе те замоли да ја прифатиш новата верзија пред да продолжиш.</p>
+<h2>Престанок</h2>
+<p>Можеш да престанеш да го користиш Scrub кога сакаш и да ја избришеш сметката во апликацијата.</p>
+<h2>Право</h2>
+<p>За овие услови важат законите на Северна Македонија. Споровите ги решаваат надлежните судови во Северна Македонија. Ако си потрошувач, ја задржуваш секоја заштита што ти ја даваат законите на твојата држава.</p>
+<h2>Контакт</h2>
+<p>Прашања за овие услови: <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></p>
+</main>
+<footer>Scrub, Najdoski Apps. <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></footer>
+</body>
+</html>

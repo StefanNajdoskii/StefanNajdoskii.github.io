@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Scrub</title>
+<meta name="description" content="Clear one person out of your photos.">
+<style>
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_semibold.ttf"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_extrabold.ttf"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest_variable.ttf"); font-weight: 100 900; font-display: swap; }
+:root { --chalk: #F2F3EF; --paper: #FFFFFF; --graphite: #23252A; --pencil: #6B6F76; --smudge: #D9DBD5; --eraser: #F2A0AE; }
+@media (prefers-color-scheme: dark) {
+  :root { --chalk: #1A1B1E; --paper: #24262A; --graphite: #ECEDE8; --pencil: #9A9EA5; --smudge: #34373C; }
+}
+* { box-sizing: border-box; }
+html { background: var(--chalk); color: var(--graphite); }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 42rem; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 40px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.wordmark { font-family: "Bricolage", system-ui, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -1.5px;
+  color: var(--graphite); text-decoration: none; position: relative; z-index: 0; line-height: 1; }
+.wordmark::before { content: ""; position: absolute; left: -4px; right: -6px; bottom: 2px; height: 14px; z-index: -1;
+  background: var(--eraser); border-radius: 8px; transform: rotate(-3deg); }
+nav a { color: var(--pencil); margin-left: 16px; font-size: 15px; }
+h1, h2 { font-family: "Bricolage", system-ui, sans-serif; font-weight: 600; line-height: 1.25; }
+:lang(mk) h1, :lang(mk) h2 { font-family: "Onest", system-ui, sans-serif; }
+h1 { font-size: 32px; margin: 48px 0 8px; letter-spacing: -0.5px; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+p, li { max-width: 68ch; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
+li::marker { color: var(--pencil); }
+.meta { color: var(--pencil); font-size: 15px; margin-top: 0; }
+.note { border: 1px solid var(--smudge); border-radius: 6px; padding: 12px 14px; font-size: 15px; margin-top: 24px; }
+a { color: var(--graphite); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--graphite); outline-offset: 3px; border-radius: 4px; }
+.links { list-style: none; padding: 0; margin: 32px 0; border-top: 1px solid var(--smudge); }
+.links li { border-bottom: 1px solid var(--smudge); margin: 0; }
+.links a { display: block; padding: 16px 0; text-decoration: none; font-size: 18px; }
+.links a:hover { text-decoration: underline; }
+footer { color: var(--pencil); font-size: 14px; padding-top: 48px; padding-bottom: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="index.html" aria-label="Scrub home">scrub</a>
+  <nav><a href="privacy-mk.html" lang="mk">Македонски</a></nav>
+</header>
+<main>
+
+<h1>Privacy policy</h1>
+<p class="meta">Last updated: 21 December 2026.</p>
+<p>Scrub helps you find photos of one person on your phone and move them to the trash or hide them. This policy explains what data the app uses and where it goes.</p>
+<h2>Your photos and face data never leave your phone</h2>
+<ul>
+<li>Scrub reads the photos on your phone only after you allow photo access.</li>
+<li>Face detection and face recognition run entirely on your phone. To compare faces, Scrub creates number-based face &quot;fingerprints&quot;. These, and the reference photos you choose, are stored only in Scrub&#x27;s private storage on your phone.</li>
+<li>Photos you hide are moved into Scrub&#x27;s private storage on your phone.</li>
+<li>None of this (photos, face fingerprints or hidden photos) is ever uploaded, synced, backed up to the cloud, or shared with us or anyone else.</li>
+<li>Uninstalling Scrub deletes all of it from your phone, hidden photos included.</li>
+</ul>
+<h2>Your account</h2>
+<p>An account is optional. You can use all of Scrub without one, and then no account details are sent anywhere. If you choose to sign in, accounts are provided by Firebase Authentication, a service of Google LLC. Depending on how you sign in, this is sent to Firebase Authentication:</p>
+<ul>
+<li><strong>Email and password:</strong> your name, email address and password. Firebase stores the password in a protected (hashed) form. We can&#x27;t see it.</li>
+<li><strong>Continue with Google:</strong> your Google account&#x27;s name, email address, profile photo link and an account identifier, provided by Google when you choose your account.</li>
+</ul>
+<p>Firebase gives your account a user ID. To keep sign-in secure and prevent abuse, Firebase Authentication also processes technical information such as your IP address and device information, and Firebase App Check uses Google Play Integrity to confirm that sign-in requests come from the genuine Scrub app. This happens only when you sign in or create an account. See Google&#x27;s privacy policy at <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and Firebase&#x27;s privacy information at <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<p>If you signed in with Google, Scrub downloads your Google profile photo to show it on the account button.</p>
+<p>We use your account data only to let you sign in. We don&#x27;t use it for advertising, and we don&#x27;t sell or share it.</p>
+<h2>Technical diagnostics (Google ML Kit)</h2>
+<p>Scrub uses Google&#x27;s ML Kit to find the faces in your photos. ML Kit runs on your phone, but it sends Google technical diagnostics about how it runs: device information (such as manufacturer, model and Android version), app information (package name and version), identifiers for this installation, performance measurements, settings such as image size and format, and event and error codes. It never sends your photos, the faces in them, face fingerprints or your account details. Google uses this information only for diagnostics and usage analytics, encrypts it in transit and doesn&#x27;t share it with third parties. Details: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+<h2>What Scrub doesn&#x27;t do</h2>
+<p>No ads. No analytics or tracking by us, apart from ML Kit&#x27;s technical diagnostics described above. No crash-reporting services. No selling or sharing of data.</p>
+<h2>Your choices</h2>
+<ul>
+<li>To delete your account, open Account &gt; Delete account. This deletes it immediately.</li>
+<li>Without the app, follow the steps at <a href="https://stefannajdoskii.github.io/Scrub/delete-account.html">https://stefannajdoskii.github.io/Scrub/delete-account.html</a>.</li>
+<li>Deleting your account removes your name, email address and user ID from Firebase Authentication. It doesn&#x27;t touch the photos on your phone or your hidden photos. They stay on your phone until you remove them or uninstall Scrub.</li>
+<li>To delete Scrub&#x27;s saved face fingerprints, uninstall Scrub or clear its storage in your phone&#x27;s settings. Both also delete your hidden photos, so restore any you want to keep first.</li>
+</ul>
+<h2>Age</h2>
+<p>Scrub is meant for people aged 16 and older. We don&#x27;t knowingly collect data from children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we&#x27;ll update the date above. For important changes, Scrub shows a notice in the app.</p>
+<h2>Contact</h2>
+<p>Stefan Najdoski (Najdoski Apps), <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></p>
+</main>
+<footer>Scrub, Najdoski Apps. <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></footer>
+</body>
+</html>

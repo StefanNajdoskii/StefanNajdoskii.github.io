@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="mk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика за приватност | Scrub</title>
+<meta name="description" content="Отстрани една личност од своите фотографии.">
+<style>
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_semibold.ttf"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Bricolage"; src: url("fonts/bricolage_extrabold.ttf"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("fonts/onest_variable.ttf"); font-weight: 100 900; font-display: swap; }
+:root { --chalk: #F2F3EF; --paper: #FFFFFF; --graphite: #23252A; --pencil: #6B6F76; --smudge: #D9DBD5; --eraser: #F2A0AE; }
+@media (prefers-color-scheme: dark) {
+  :root { --chalk: #1A1B1E; --paper: #24262A; --graphite: #ECEDE8; --pencil: #9A9EA5; --smudge: #34373C; }
+}
+* { box-sizing: border-box; }
+html { background: var(--chalk); color: var(--graphite); }
+body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main, header, footer { max-width: 42rem; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 40px; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.wordmark { font-family: "Bricolage", system-ui, sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -1.5px;
+  color: var(--graphite); text-decoration: none; position: relative; z-index: 0; line-height: 1; }
+.wordmark::before { content: ""; position: absolute; left: -4px; right: -6px; bottom: 2px; height: 14px; z-index: -1;
+  background: var(--eraser); border-radius: 8px; transform: rotate(-3deg); }
+nav a { color: var(--pencil); margin-left: 16px; font-size: 15px; }
+h1, h2 { font-family: "Bricolage", system-ui, sans-serif; font-weight: 600; line-height: 1.25; }
+:lang(mk) h1, :lang(mk) h2 { font-family: "Onest", system-ui, sans-serif; }
+h1 { font-size: 32px; margin: 48px 0 8px; letter-spacing: -0.5px; }
+h2 { font-size: 20px; margin: 36px 0 8px; }
+p, li { max-width: 68ch; }
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
+li::marker { color: var(--pencil); }
+.meta { color: var(--pencil); font-size: 15px; margin-top: 0; }
+.note { border: 1px solid var(--smudge); border-radius: 6px; padding: 12px 14px; font-size: 15px; margin-top: 24px; }
+a { color: var(--graphite); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--graphite); outline-offset: 3px; border-radius: 4px; }
+.links { list-style: none; padding: 0; margin: 32px 0; border-top: 1px solid var(--smudge); }
+.links li { border-bottom: 1px solid var(--smudge); margin: 0; }
+.links a { display: block; padding: 16px 0; text-decoration: none; font-size: 18px; }
+.links a:hover { text-decoration: underline; }
+footer { color: var(--pencil); font-size: 14px; padding-top: 48px; padding-bottom: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="wordmark" href="index-mk.html" aria-label="Почетна на Scrub">scrub</a>
+  <nav><a href="privacy.html" lang="en">English</a></nav>
+</header>
+<main>
+<p class="note">Ова е превод за полесно читање. Важечка е англиската верзија.</p>
+<h1>Политика за приватност</h1>
+<p class="meta">Последна измена: 21 декември 2026.</p>
+<p>Scrub ти помага да ги најдеш фотографиите од една личност на телефонот и да ги преместиш во корпа или да ги скриеш. Оваа политика објаснува кои податоци ги користи апликацијата и каде одат.</p>
+<h2>Твоите фотографии и податоците за лицата никогаш не го напуштаат телефонот</h2>
+<ul>
+<li>Scrub ги чита фотографиите на телефонот само откако ќе дозволиш пристап до фотографиите.</li>
+<li>Откривањето и препознавањето лица работат целосно на твојот телефон. За да споредува лица, Scrub создава бројчени „отпечатоци“ од лицата. Тие и референтните фотографии што ќе ги избереш се чуваат само во приватниот простор на Scrub на твојот телефон.</li>
+<li>Фотографиите што ќе ги скриеш се преместуваат во приватниот простор на Scrub на твојот телефон.</li>
+<li>Ништо од ова (фотографии, отпечатоци од лица или скриени фотографии) никогаш не се поставува на интернет, не се синхронизира, не се зачувува во облак и не се споделува со нас или со некој друг.</li>
+<li>Ако го деинсталираш Scrub, сето ова се брише од телефонот, вклучително и скриените фотографии.</li>
+</ul>
+<h2>Твојата сметка</h2>
+<p>Сметката не е задолжителна. Можеш да го користиш целиот Scrub без неа, и тогаш никакви податоци за сметка не се испраќаат никаде. Ако избереш да се најавиш, сметките ги обезбедува Firebase Authentication, услуга на Google LLC. Зависно од начинот на најава, до Firebase Authentication се испраќа:</p>
+<ul>
+<li><strong>Е-пошта и лозинка:</strong> твоето име, адресата на е-пошта и лозинката. Firebase ја чува лозинката во заштитена (хеширана) форма. Ние не можеме да ја видиме.</li>
+<li><strong>Продолжи со Google:</strong> името на твојата сметка на Google, адресата на е-пошта, врската до профилната фотографија и идентификатор на сметката, што ги дава Google кога ќе ја избереш сметката.</li>
+</ul>
+<p>Firebase ѝ дава на твојата сметка кориснички ID. За најавата да биде безбедна и за да се спречи злоупотреба, Firebase Authentication обработува и технички информации, како IP-адресата и информации за уредот, а Firebase App Check користи Google Play Integrity за да потврди дека барањата за најава доаѓаат од вистинската апликација Scrub. Ова се случува само кога се најавуваш или создаваш сметка. Погледни ја политиката за приватност на Google на <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> и информациите за приватност на Firebase на <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<p>Ако си се најавил со Google, Scrub ја презема твојата профилна фотографија од Google за да ја прикаже на копчето за сметката.</p>
+<p>Податоците за сметката ги користиме само за да можеш да се најавиш. Не ги користиме за реклами и не ги продаваме ниту споделуваме.</p>
+<h2>Технички дијагностички податоци (Google ML Kit)</h2>
+<p>Scrub го користи ML Kit на Google за да ги најде лицата на твоите фотографии. ML Kit работи на твојот телефон, но до Google испраќа технички дијагностички податоци за тоа како работи: информации за уредот (како производител, модел и верзија на Android), информации за апликацијата (име на пакетот и верзија), идентификатори за оваа инсталација, мерења на перформансите, поставки како големина и формат на сликата, и кодови за настани и грешки. Никогаш не ги испраќа твоите фотографии, лицата на нив, отпечатоците од лица ниту податоците за сметката. Google ги користи овие информации само за дијагностика и анализа на користењето, ги шифрира при пренос и не ги споделува со трети страни. Детали: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+<h2>Што не прави Scrub</h2>
+<p>Нема реклами. Нема аналитика ни следење од наша страна, освен техничките дијагностички податоци на ML Kit опишани погоре. Нема услуги за пријавување грешки. Не продаваме и не споделуваме податоци.</p>
+<h2>Твоите избори</h2>
+<ul>
+<li>За да ја избришеш сметката, отвори Сметка &gt; Избриши ја сметката. Сметката се брише веднаш.</li>
+<li>Без апликацијата, следи ги чекорите на <a href="https://stefannajdoskii.github.io/Scrub/delete-account.html">https://stefannajdoskii.github.io/Scrub/delete-account.html</a>.</li>
+<li>Бришењето на сметката ги отстранува твоето име, адресата на е-пошта и корисничкиот ID од Firebase Authentication. Не ги допира фотографиите на телефонот ни скриените фотографии. Тие остануваат на телефонот додека не ги отстраниш или не го деинсталираш Scrub.</li>
+<li>За да ги избришеш зачуваните отпечатоци од лица, деинсталирај го Scrub или избриши го неговиот простор во поставките на телефонот. И двете ги бришат и скриените фотографии, па пред тоа врати ги оние што сакаш да ги задржиш.</li>
+</ul>
+<h2>Возраст</h2>
+<p>Scrub е наменет за луѓе на 16 или повеќе години. Не собираме свесно податоци од деца.</p>
+<h2>Промени</h2>
+<p>Ако оваа политика се промени, ќе го ажурираме датумот погоре. За важни промени, Scrub ќе прикаже известување во апликацијата.</p>
+<h2>Контакт</h2>
+<p>Стефан Најдоски (Najdoski Apps), <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></p>
+</main>
+<footer>Scrub, Najdoski Apps. <a href="mailto:najdoskistefan1@gmail.com">najdoskistefan1@gmail.com</a></footer>
+</body>
+</html>
